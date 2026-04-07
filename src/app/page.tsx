@@ -154,7 +154,7 @@ export default function AIAgentsTemplatePage() {
                 tag="AI Agents Platform"
                 tagIcon={Bot}
                 title="Build Autonomous AI Agents That Actually Work"
-                description="Deploy intelligent agents that can reason, use tools, and collaborate to automate your most complex workflows."
+                description="Deploy intelligent agents that can reason, use tools, and collaborate to reduce operational costs by 80% while automating your most complex workflows."
                 buttons={[
                     { text: "Get Started", href: "#" },
                     { text: "Learn More", href: "#" },
